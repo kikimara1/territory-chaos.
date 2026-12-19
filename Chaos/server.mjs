@@ -25,4 +25,4 @@ createServer(async (req,res)=>{
     console.error(error)
     res.writeHead(500).end()
   }
-}).listen(port,process.env.HOST || '127.0.0.1',()=>console.log('http://localhost:'+port))
+}).listen(port, '0.0.0.0', () => console.log('Server running on port ' + port));
